@@ -20,10 +20,10 @@
     "@yard/db": "workspace:*",
     "@yard/protocol": "workspace:*",
     "@t3-oss/env-core": "^0.13.11",
-    "@trpc/server": "^11.29.5",
-    "better-auth": "^1.7.27",
+    "@trpc/server": "^11.32.0",
+    "better-auth": "^1.7.28",
     "drizzle-orm": "^0.45.4",
-    "hono": "^4.13.19",
+    "hono": "^4.13.23",
     "jose": "^6.2.18",
     "zod": "^4.6.7"
   }
