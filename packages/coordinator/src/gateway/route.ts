@@ -1,7 +1,7 @@
+import { createBunWebSocket } from "@hono/bun";
 import type { CoordinatorMessage } from "@yard/protocol";
 import type { ServerWebSocket } from "bun";
 import { Hono } from "hono";
-import { createBunWebSocket } from "hono/bun";
 import { bearerFrom } from "../lib/provider-token.ts";
 import { type AuthedProvider, authenticateProvider, GatewaySession } from "./handler.ts";
 
