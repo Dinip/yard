@@ -229,9 +229,10 @@ socket. `ProviderConnection.command()` correlates a request with its
 `command.result` and bounds it with a 15s timeout — a provider that accepts a
 command and never answers must not wedge a tRPC caller.
 
-Bun needs the socket handlers at the server level, so `gatewayWebSocket` is
-passed to `Bun.serve({ websocket })` in `src/index.ts`. Omitting it makes every
-upgrade silently fail.
+The provider gateway uses `@hono/bun` for WebSocket upgrades. Bun needs the
+socket handlers at the server level, so `gatewayWebSocket` is passed to
+`Bun.serve({ websocket })` in `src/index.ts`. Omitting it makes every upgrade
+silently fail.
 
 ### The registry is in-memory
 
