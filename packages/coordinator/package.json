@@ -19,12 +19,12 @@
   "dependencies": {
     "@yard/db": "workspace:*",
     "@yard/protocol": "workspace:*",
-    "@hono/bun": "^1.0.2",
+    "@hono/bun": "^1.0.3",
     "@t3-oss/env-core": "^0.13.11",
-    "@trpc/server": "^11.37.1",
-    "better-auth": "^1.7.30",
+    "@trpc/server": "^11.37.2",
+    "better-auth": "^1.7.32",
     "drizzle-orm": "^0.45.4",
-    "hono": "^5.0.3",
+    "hono": "^5.0.5",
     "jose": "^6.3.1",
     "zod": "^4.6.7"
   }
